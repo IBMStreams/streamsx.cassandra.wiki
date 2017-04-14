@@ -1,4 +1,4 @@
-# A Crash Course in Developing Streams Operators
+# A Crash Course in Developing Streams Operators Using Java and Scala
 (Or maintaining said operators)
 
 ## Disclaimer
