@@ -3,7 +3,7 @@
 
 ## Disclaimer
 
-This is an adaptation of an internal doc I wrote with all the proprietary stuff removed. This is a caffeine-fueled, semi-stream-of-consciousness wall of text. I apologize.
+This document is an adaptation of an internal document used during the development of this and other operators. It is meant to document my workflow for any others who may come along after me to do development on streamsx.cassandra. Take my workflow and make it your own!
 
 ## Now On To Business
 
@@ -60,22 +60,10 @@ See elsewhere in these docs for more on those topics.
 
 ## Getting Your Dev Environment Going
 
-So you'll need the Streams 4.2 or later QSE VM. The new clusters that are managed by the StreamsAAS guys
-are running 4.2.0 or later. The Streams cluster that Emily created is running 4.1.1, and that's
-getting deprecated ASAP. Unless you have a really specific reason, you want to develop for 4.2.0+.
+### Picking Your Editor
+I have an extremely strong preference for using IntelliJ in any Scala/SBT workflow, and I've included instructions for installing IntelliJ on the QSE VM.
 
-This matters a lot for two important reasons.
-
-1. **You can install IntelliJ on the Streams 4.2 QSE.** 
-2. **The way you do configuration changes (for the better) between 4.1.x and 4.2**
-
-### Rambling About The Bad Old Days
-OMG, being able to install IntelliJ is a game changer. You don't want to know
-about our workflow with the 4.1.1 QSE but I'll tell you anyway. It was like:
-
-`Rant removed due to proprietary workflow info`
-
-So now do you see why having IntelliJ on the VM is such a game changer??
+There is no reason you can't use Streams Studio, Vim, or whatever as your editor of choice. None of these instructions are specific to IntelliJ except for the IntelliJ installation.
 
 ### Installing IntelliJ
 Okay, so you want to get IntelliJ installed. The Community Edition is fine.
